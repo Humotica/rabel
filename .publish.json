@@ -1,0 +1,16 @@
+{
+  "package": "rabel",
+  "registries": {
+    "pypi": {
+      "url": "https://pypi.org/project/rabel/",
+      "version": "0.3.2",
+      "deprecated": false
+    }
+  },
+  "publish": {
+    "pypi": {
+      "command": "cd /srv/jtel-stack/packages/rabel && python -m build && twine upload dist/*",
+      "auth": "~/.pypirc [pypi] token"
+    }
+  }
+}
